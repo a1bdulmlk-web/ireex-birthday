@@ -1,0 +1,185 @@
+{
+  "_readme": "Personal configuration for IREEX EMPIRE. Edit this file after building (it is copied as-is into dist/). A media slot takes one path or a list of paths; leave it empty (\"\") to hide it. Paths are relative to the site root, e.g. \"assets/memories/ride.mp4\". \"gallery\" is the memory wall shown in the archive and at the party: each entry has src, an optional caption (text, or {en, it}) and, for videos, a poster image.",
+  "playerName": "Ireex",
+  "fromName": "Malek",
+  "birthdayDate": "December 21",
+  "finalMessage": {
+    "en": "Ireex, actually, I don't know where to start or what to say.\n\nBut I would say you are a really, really, really amazing person. You made me laugh, and I enjoyed every single moment I spent with you.\n\nYou are, believe me, you are not an ordinary person. You are passionate, ambitious, and so much fun to be around.\n\nYou made my trip to Dublin unforgettable. You know why? Because you are such a lovely friend. You understand my vibe, and you go along with me in my crazy moments.\n\nI just want to say thank you. For everything, and for every moment.\n\nAnd I know we will meet again in the future. We will keep chasing our dreams.\n\nI believe in you, Ireex. You are a strong woman, and I know how hard you are working for the future you want. I've always believed in you, and I always will.\n\nSo keep going. Don't let anything stand between you and your goals, or hurt you.\n\nAnd last thing: happy birthday, Ireex, my lovely friend.",
+    "it": "Ireex, actually, I don't know where to start or what to say.\n\nBut I would say you are a really, really, really amazing person. You made me laugh, and I enjoyed every single moment I spent with you.\n\nYou are, believe me, you are not an ordinary person. You are passionate, ambitious, and so much fun to be around.\n\nYou made my trip to Dublin unforgettable. You know why? Because you are such a lovely friend. You understand my vibe, and you go along with me in my crazy moments.\n\nI just want to say thank you. For everything, and for every moment.\n\nAnd I know we will meet again in the future. We will keep chasing our dreams.\n\nI believe in you, Ireex. You are a strong woman, and I know how hard you are working for the future you want. I've always believed in you, and I always will.\n\nSo keep going. Don't let anything stand between you and your goals, or hurt you.\n\nAnd last thing: happy birthday, Ireex, my lovely friend."
+  },
+  "unfinishedBusiness": {
+    "en": [
+      "By the way, Ireex... who's going to Language Exchange with me now?",
+      "You still owe me that one."
+    ],
+    "it": [
+      "A proposito, Ireex... chi viene al Language Exchange con me adesso?",
+      "Me ne devi ancora uno."
+    ]
+  },
+  "media": {
+    "_comment": "Real photos/videos only. Supported: .jpg .png .webp for images, .mp4 .webm for videos.",
+    "friendshipPhoto": "assets/memories/park-picnic-fa91fd.jpg",
+    "case001_rideVideo": "assets/memories/ride.mp4",
+    "case001_ridePhoto": "assets/memories/ride-poster.jpg",
+    "case002_photo": "assets/memories/game-room-0ed5cc.jpg",
+    "case002_gameVideo": "assets/memories/it-takes-two-session-352bfb.mp4",
+    "case003_belfastPhoto": [
+      "assets/memories/queens-belfast.jpg",
+      "assets/memories/causeway.jpg"
+    ],
+    "case003_filmImage": "assets/memories/7cb23e63-image-3165ac.jpg",
+    "case004_costaPhoto": "",
+    "case004_malekSing": "assets/audio/m12sing-2e8bd5.mp3",
+    "songAudio": "assets/song/giurin-giurello-5269fc.mp3",
+    "songLyrics": "assets/song/giurin-giurello.lyrics.json",
+    "letterAudio": "assets/song/letter-e33502.mp3",
+    "finalePhoto": "assets/memories/selfie-bw.jpg",
+    "case002_gameTitle": "assets/memories/it-takes-two-title-53c5e0.jpg",
+    "laugh_malek_muffled": "assets/audio/laugh-malek-muffled-b35ac3.mp3",
+    "laugh_malek_stifled": "assets/audio/laugh-malek-stifled-e37a5e.mp3",
+    "laugh_malek_burst": "assets/audio/laugh-malek-burst-0bb347.mp3",
+    "laugh_malek_tears": "assets/audio/laugh-malek-tears-f95b31.mp3",
+    "laugh_malek_costa": "assets/audio/laugh-malek-costa-9a64c5.mp3",
+    "laugh_malek_film": "assets/audio/laugh-malek-film-895b08.mp3",
+    "laugh_malek_game": "assets/audio/laugh-malek-game-09b38d.mp3",
+    "songCover": "assets/memories/selfie-bw.jpg",
+    "memoryFileIntro": "assets/memories/lovely-memories-257d75.mp4",
+    "laugh_erix_real": "assets/audio/laugh-erix-real-9d21e1.mp3",
+    "laugh_erix_film": "assets/audio/laugh-erix-film-44226b.mp3",
+    "laugh_erix_short": "assets/audio/laugh-erix-short-3f9422.mp3",
+    "applause_real": "assets/audio/applause-real-sandermotions277021-trim-b57f5b.mp3",
+    "cough_erix": "assets/audio/cough-erix-owlstorm151213-trim-b96a57.mp3"
+  },
+  "gallery": [
+    {
+      "src": "assets/memories/ride.mp4",
+      "poster": "assets/memories/ride-poster.jpg",
+      "caption": {
+        "en": "When everyone else said no you know what you said? Of course let’s go 🫡",
+        "it": "Quando tutti gli altri hanno detto di no, sai cosa hai detto tu? Certo, andiamo 🫡"
+      }
+    },
+    {
+      "src": "assets/memories/queens-belfast.jpg",
+      "caption": {
+        "en": "Do you think we’ll study for our master’s degrees here one day? Hahahaha",
+        "it": "Pensi che un giorno faremo il master qui? Ahahahah"
+      }
+    },
+    {
+      "src": "assets/memories/causeway.jpg",
+      "caption": {
+        "en": "Sleeping was the best part you definitely missed out hahaha",
+        "it": "Dormire è stata la parte migliore, te la sei decisamente persa ahahah"
+      }
+    },
+    {
+      "src": "assets/memories/cliff-selfie-9afd40.mp4",
+      "poster": "assets/memories/cliff-selfie-9afd40-poster.jpg",
+      "caption": {
+        "en": "We nearly fell back then but honestly you were so brave 😎",
+        "it": "Quella volta stavamo quasi per cadere, ma sinceramente sei stata coraggiosissima 😎"
+      }
+    },
+    {
+      "src": "assets/memories/hill-crew-ad6229.jpg",
+      "caption": {
+        "en": "Yesss this is the crazy girl I know",
+        "it": "Sììì, questa è la ragazza pazza che conosco"
+      }
+    },
+    {
+      "src": "assets/memories/phoenix-park.jpg",
+      "caption": {
+        "en": "That trip was quick but fantastic",
+        "it": "Quel giro è stato veloce ma fantastico"
+      }
+    },
+    {
+      "src": "assets/memories/deer-selfie-9e84dd.jpg",
+      "caption": {
+        "en": "There are two kinds of deer in this photo I’ll let you decide who’s who 😏",
+        "it": "In questa foto ci sono due tipi di cervi, ti lascio decidere chi è chi 😏"
+      }
+    },
+    {
+      "src": "assets/memories/pizza-night.jpg",
+      "caption": {
+        "en": "I still believe that pizza was better than the Italian one 😂",
+        "it": "Continuo a pensare che quella pizza fosse meglio di quella italiana 😂"
+      }
+    },
+    {
+      "src": "assets/memories/pasta-night-627d71.jpg",
+      "caption": {
+        "en": "Thank you for coming that day. I had such a great time with you all 👌🏻",
+        "it": "Grazie per essere venuta quel giorno. Mi sono divertito tantissimo con tutti voi 👌🏻"
+      }
+    },
+    {
+      "src": "assets/memories/park-cards.mp4",
+      "poster": "assets/memories/park-cards-poster.jpg",
+      "caption": {
+        "en": "Hahahahaha I laughed every single second you’re terrible at this game 🤣🤍",
+        "it": "Ahahahahah ho riso ogni singolo secondo, sei terribile a questo gioco 🤣🤍"
+      }
+    },
+    {
+      "src": "assets/memories/park-picnic-fa91fd.jpg",
+      "caption": {
+        "en": "Those were such lovely moments",
+        "it": "Sono stati momenti bellissimi"
+      }
+    },
+    {
+      "src": "assets/memories/beach-picnic-62d775.jpg",
+      "caption": {
+        "en": "Remember when we went to that fake beach? 🤣🤣🤣",
+        "it": "Ti ricordi quando siamo andati in quella spiaggia finta? 🤣🤣🤣"
+      }
+    },
+    {
+      "src": "assets/memories/rain-jacket.jpg",
+      "caption": {
+        "en": "I love this photo you look amazing here hahaha but if you rode a bike towards me dressed like this I’d get out of the way immediately 😂",
+        "it": "Adoro questa foto, qui sei stupenda ahahah, ma se mi venissi incontro in bici vestita così mi sposterei subito 😂"
+      }
+    },
+    {
+      "src": "assets/memories/selfie-bw.jpg",
+      "caption": {
+        "en": "Dublin, in black and white.",
+        "it": "Dublino, in bianco e nero."
+      }
+    },
+    {
+      "src": "assets/memories/summer-selfie-c58928.jpg",
+      "caption": {
+        "en": "We made up our own special song before taking this photo the words meant absolutely nothing but it was amazing 😂",
+        "it": "Prima di scattare questa foto ci siamo inventati una canzone tutta nostra: le parole non avevano nessun senso, ma è stato fantastico 😂"
+      }
+    },
+    {
+      "src": "assets/memories/nobody-drinks-328c25.mp4",
+      "poster": "assets/memories/nobody-drinks-328c25-poster.jpg",
+      "final": true,
+      "caption": {
+        "en": "You can fit into any vibe and that’s one of the things that makes you such an amazing friend ❤️",
+        "it": "Riesci a stare bene in qualsiasi atmosfera, ed è una delle cose che ti rendono un’amica così speciale ❤️"
+      }
+    }
+  ],
+  "letterTimes": [
+    0.0,
+    7.0,
+    20.1,
+    31.5,
+    44.8,
+    52.1,
+    58.8,
+    73.9,
+    81.7,
+    88.9
+  ]
+}

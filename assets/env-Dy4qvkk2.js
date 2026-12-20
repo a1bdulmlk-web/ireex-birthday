@@ -1,0 +1,4 @@
+import{S as v,a as e,n as u,b as l,M as c,r as d}from"./three-Bi32AO6H.js";function p(r,i,n,t=1500,a,s=16769192){const m=new v({side:u,depthWrite:!1,fog:!1,uniforms:{top:{value:new e(r)},mid:{value:new e(i)},bottom:{value:new e(n)},sun:{value:(a??new l(0,-1,0)).clone().normalize()},sunC:{value:new e(s)}},vertexShader:"varying vec3 vDir; void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",fragmentShader:`uniform vec3 top; uniform vec3 mid; uniform vec3 bottom; uniform vec3 sun; uniform vec3 sunC; varying vec3 vDir;
+      void main(){ float h = vDir.y; vec3 c = h > 0.0 ? mix(mid, top, smoothstep(0.0, 0.55, h)) : mix(mid, bottom, smoothstep(0.0, 0.25, -h));
+      float s = max(dot(vDir, sun), 0.0); c += sunC * (pow(s, 600.0) * 2.5 + pow(s, 8.0) * 0.35);
+      gl_FragColor = vec4(c, 1.0); }`}),o=new c(new d(t,32,16),m);return o.renderOrder=-10,o.frustumCulled=!1,o}export{p as s};

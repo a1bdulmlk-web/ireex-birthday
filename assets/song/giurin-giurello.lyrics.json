@@ -1,0 +1,663 @@
+{
+ "title": "Giurin Giurello: Rise to the Dream",
+ "_about": "Lyrics as embedded in the final recording (ID3 lyrics tag), timed to the recording by speech recognition (whisper large-v3-turbo, overlapping windows) and checked line by line. lang: the language sung; en: the English shown for Italian lines when the game is in English.",
+ "lines": [
+  {
+   "a": 1.8,
+   "b": 4.2,
+   "lang": "en",
+   "text": "One day, you're gonna be a businesswoman.",
+   "spoken": true
+  },
+  {
+   "a": 5.0,
+   "b": 6.5,
+   "lang": "en",
+   "text": "And you're gonna be a businessman!",
+   "spoken": true
+  },
+  {
+   "a": 8.3,
+   "b": 9.6,
+   "lang": "en",
+   "text": "Give me your pinky!",
+   "spoken": true,
+   "pinky": true
+  },
+  {
+   "a": 10.9,
+   "b": 11.8,
+   "lang": "it",
+   "text": "Giurin giurello.",
+   "spoken": true,
+   "pinky": true
+  },
+  {
+   "a": 12.6,
+   "b": 14.1,
+   "lang": "it",
+   "text": "Giurin giurello!",
+   "spoken": true,
+   "pinky": true
+  },
+  {
+   "a": 39.2,
+   "b": 42.4,
+   "lang": "it",
+   "text": "Torino, Dublino, si parte da zero,",
+   "en": "Turin, Dublin, starting from zero,"
+  },
+  {
+   "a": 42.4,
+   "b": 45.3,
+   "lang": "it",
+   "text": "il primo giorno non conosci nessuno.",
+   "en": "day one, you don’t know a soul."
+  },
+  {
+   "a": 45.3,
+   "b": 49.1,
+   "lang": "it",
+   "text": "E adesso, Ireex, per uscire da un locale,",
+   "en": "And now, Ireex, just to leave a bar,"
+  },
+  {
+   "a": 49.1,
+   "b": 53.1,
+   "lang": "it",
+   "text": "ci metti mezz'ora a salutare!",
+   "en": "you need half an hour of goodbyes!"
+  },
+  {
+   "a": 53.3,
+   "b": 55.4,
+   "lang": "it",
+   "text": "Sei la prima a dire",
+   "en": "You’re the first to say"
+  },
+  {
+   "a": 55.4,
+   "b": 57.8,
+   "lang": "it",
+   "text": "«Non ce la faccio»...",
+   "en": "“I can’t do this”..."
+  },
+  {
+   "a": 57.9,
+   "b": 59.6,
+   "lang": "it",
+   "text": "Ma se una strada è chiusa,",
+   "en": "But if one road is closed,"
+  },
+  {
+   "a": 59.6,
+   "b": 61.2,
+   "lang": "it",
+   "text": "ne hai già in mente altre tre!",
+   "en": "you’ve already got three more in mind!"
+  },
+  {
+   "a": 61.4,
+   "b": 64.3,
+   "lang": "it",
+   "text": "E mentre ancora dubiti di te...",
+   "en": "And while you’re still doubting yourself..."
+  },
+  {
+   "a": 64.3,
+   "b": 66.3,
+   "lang": "it",
+   "text": "Guarda dove sei!",
+   "en": "Look where you are!"
+  },
+  {
+   "a": 67.6,
+   "b": 70.0,
+   "lang": "it",
+   "text": "Giurin giurello,"
+  },
+  {
+   "a": 70.0,
+   "b": 73.0,
+   "lang": "it",
+   "text": "deve ancora venire il bello!",
+   "en": "the best is yet to come!"
+  },
+  {
+   "a": 73.0,
+   "b": 75.9,
+   "lang": "it",
+   "text": "Ehi, Ireex, ci pensi mai?",
+   "en": "Hey, Ireex, do you ever think about it?"
+  },
+  {
+   "a": 75.9,
+   "b": 79.5,
+   "lang": "it",
+   "text": "Quello che ieri sembrava impossibile,",
+   "en": "What looked impossible yesterday,"
+  },
+  {
+   "a": 79.5,
+   "b": 81.3,
+   "lang": "it",
+   "text": "oggi lo fai...",
+   "en": "today you just do it..."
+  },
+  {
+   "a": 81.3,
+   "b": 84.0,
+   "lang": "it",
+   "text": "Oggi lo fai!",
+   "en": "Today you do it!"
+  },
+  {
+   "a": 84.4,
+   "b": 86.0,
+   "lang": "it",
+   "text": "Giurin giurello,"
+  },
+  {
+   "a": 86.0,
+   "b": 88.1,
+   "lang": "it",
+   "text": "deve ancora venire il bello!",
+   "en": "the best is yet to come!"
+  },
+  {
+   "a": 89.0,
+   "b": 90.2,
+   "lang": "en",
+   "text": "Remember this?",
+   "spoken": true
+  },
+  {
+   "a": 90.7,
+   "b": 91.4,
+   "lang": "en",
+   "text": "One, two.",
+   "spoken": true
+  },
+  {
+   "a": 91.5,
+   "b": 92.9,
+   "lang": "en",
+   "text": "One, two!",
+   "spoken": true
+  },
+  {
+   "a": 92.9,
+   "b": 95.1,
+   "lang": "en",
+   "text": "Okay, that's officially our dance!",
+   "spoken": true
+  },
+  {
+   "a": 95.7,
+   "b": 97.3,
+   "lang": "it",
+   "text": "Chi ti vede improvvisare",
+   "en": "Whoever sees you improvising"
+  },
+  {
+   "a": 97.3,
+   "b": 99.0,
+   "lang": "it",
+   "text": "tutti quei passi in pista",
+   "en": "all those steps on the dance floor"
+  },
+  {
+   "a": 99.0,
+   "b": 100.9,
+   "lang": "it",
+   "text": "non sa quanti ne hai già in mente",
+   "en": "has no idea how many you’ve already planned"
+  },
+  {
+   "a": 100.9,
+   "b": 102.6,
+   "lang": "it",
+   "text": "per il resto della vita.",
+   "en": "for the rest of your life."
+  },
+  {
+   "a": 102.6,
+   "b": 104.7,
+   "lang": "it",
+   "text": "Oggi il tuo nome è sulla torta,",
+   "en": "Today your name is on the cake,"
+  },
+  {
+   "a": 104.7,
+   "b": 106.8,
+   "lang": "it",
+   "text": "domani sulla porta...",
+   "en": "tomorrow, on the door..."
+  },
+  {
+   "a": 106.8,
+   "b": 109.3,
+   "lang": "it",
+   "text": "Della tua società!",
+   "en": "...of your own company!"
+  },
+  {
+   "a": 109.6,
+   "b": 110.6,
+   "lang": "en",
+   "text": "Wait, wait...",
+   "spoken": true
+  },
+  {
+   "a": 110.6,
+   "b": 113.2,
+   "lang": "en",
+   "text": "Can you imagine me being your boss one day?",
+   "spoken": true
+  },
+  {
+   "a": 113.4,
+   "b": 114.0,
+   "lang": "it",
+   "text": "Ma giuro?!",
+   "spoken": true
+  },
+  {
+   "a": 114.0,
+   "b": 114.6,
+   "lang": "en",
+   "text": "What?",
+   "spoken": true
+  },
+  {
+   "a": 114.7,
+   "b": 116.2,
+   "lang": "en",
+   "text": "I'm checking my contract.",
+   "spoken": true
+  },
+  {
+   "a": 116.3,
+   "b": 118.2,
+   "lang": "it",
+   "text": "Sei la prima a dire",
+   "en": "You’re the first to say"
+  },
+  {
+   "a": 118.2,
+   "b": 120.1,
+   "lang": "it",
+   "text": "«Non ce la faccio»...",
+   "en": "“I can’t do this”..."
+  },
+  {
+   "a": 120.1,
+   "b": 122.2,
+   "lang": "it",
+   "text": "E l'ultima a mollare!",
+   "en": "And the last to give up!"
+  },
+  {
+   "a": 122.2,
+   "b": 126.0,
+   "lang": "it",
+   "text": "E mentre ancora dubiti di te...",
+   "en": "And while you’re still doubting yourself..."
+  },
+  {
+   "a": 126.3,
+   "b": 129.3,
+   "lang": "it",
+   "text": "Guarda dove sei!",
+   "en": "Look where you are!"
+  },
+  {
+   "a": 129.7,
+   "b": 132.2,
+   "lang": "it",
+   "text": "Giurin giurello,"
+  },
+  {
+   "a": 132.2,
+   "b": 135.2,
+   "lang": "it",
+   "text": "deve ancora venire il bello!",
+   "en": "the best is yet to come!"
+  },
+  {
+   "a": 135.2,
+   "b": 138.1,
+   "lang": "it",
+   "text": "Ehi, Ireex, ci pensi mai?",
+   "en": "Hey, Ireex, do you ever think about it?"
+  },
+  {
+   "a": 138.1,
+   "b": 141.7,
+   "lang": "it",
+   "text": "Quello che ieri sembrava impossibile,",
+   "en": "What looked impossible yesterday,"
+  },
+  {
+   "a": 141.7,
+   "b": 143.5,
+   "lang": "it",
+   "text": "oggi lo fai...",
+   "en": "today you just do it..."
+  },
+  {
+   "a": 143.5,
+   "b": 146.2,
+   "lang": "it",
+   "text": "Oggi lo fai!",
+   "en": "Today you do it!"
+  },
+  {
+   "a": 146.6,
+   "b": 148.2,
+   "lang": "it",
+   "text": "Giurin giurello,"
+  },
+  {
+   "a": 148.2,
+   "b": 150.4,
+   "lang": "it",
+   "text": "deve ancora venire il bello!",
+   "en": "the best is yet to come!"
+  },
+  {
+   "a": 151.2,
+   "b": 154.9,
+   "lang": "it",
+   "text": "Ireex..."
+  },
+  {
+   "a": 154.9,
+   "b": 156.6,
+   "lang": "it",
+   "text": "Oggi è il tuo giorno.",
+   "en": "Today is your day."
+  },
+  {
+   "a": 156.6,
+   "b": 158.5,
+   "lang": "it",
+   "text": "Non festeggiamo solo",
+   "en": "We’re not only celebrating"
+  },
+  {
+   "a": 158.5,
+   "b": 161.1,
+   "lang": "it",
+   "text": "la donna che diventerai...",
+   "en": "the woman you’ll become..."
+  },
+  {
+   "a": 161.1,
+   "b": 163.1,
+   "lang": "it",
+   "text": "Ma anche la ragazza",
+   "en": "but also the girl"
+  },
+  {
+   "a": 163.1,
+   "b": 164.9,
+   "lang": "it",
+   "text": "che ci prova ogni giorno,",
+   "en": "who keeps trying every day,"
+  },
+  {
+   "a": 164.9,
+   "b": 166.9,
+   "lang": "it",
+   "text": "anche senza sapere...",
+   "en": "even without knowing..."
+  },
+  {
+   "a": 166.9,
+   "b": 169.9,
+   "lang": "it",
+   "text": "Come andrà a finire.",
+   "en": "how it will all turn out."
+  },
+  {
+   "a": 170.5,
+   "b": 172.4,
+   "lang": "en",
+   "text": "You know what's funny?",
+   "spoken": true
+  },
+  {
+   "a": 173.0,
+   "b": 175.1,
+   "lang": "en",
+   "text": "You used to worry about your English.",
+   "spoken": true
+  },
+  {
+   "a": 175.1,
+   "b": 177.3,
+   "lang": "en",
+   "text": "But all that time in Dublin...",
+   "spoken": true
+  },
+  {
+   "a": 177.3,
+   "b": 180.4,
+   "lang": "en",
+   "text": "I understood every word you said.",
+   "spoken": true
+  },
+  {
+   "a": 180.6,
+   "b": 182.8,
+   "lang": "en",
+   "text": "And I still remember"
+  },
+  {
+   "a": 182.8,
+   "b": 184.6,
+   "lang": "en",
+   "text": "every single one."
+  },
+  {
+   "a": 185.6,
+   "b": 186.6,
+   "lang": "it",
+   "text": "Due mignoli,",
+   "en": "Two pinkies,",
+   "pinky": true
+  },
+  {
+   "a": 186.6,
+   "b": 188.4,
+   "lang": "it",
+   "text": "due sogni enormi.",
+   "en": "two enormous dreams.",
+   "pinky": true
+  },
+  {
+   "a": 188.6,
+   "b": 190.0,
+   "lang": "it",
+   "text": "Il tuo l'ho detto io...",
+   "en": "I said your dream out loud...",
+   "pinky": true
+  },
+  {
+   "a": 190.4,
+   "b": 192.3,
+   "lang": "it",
+   "text": "Il mio l'hai detto tu.",
+   "en": "and you said mine.",
+   "pinky": true
+  },
+  {
+   "a": 192.6,
+   "b": 194.7,
+   "lang": "en",
+   "text": "Future businesswoman...",
+   "spoken": true
+  },
+  {
+   "a": 194.7,
+   "b": 197.0,
+   "lang": "en",
+   "text": "You know I meant it, right?",
+   "spoken": true
+  },
+  {
+   "a": 198.3,
+   "b": 199.2,
+   "lang": "en",
+   "text": "Malek...",
+   "spoken": true
+  },
+  {
+   "a": 199.2,
+   "b": 200.6,
+   "lang": "en",
+   "text": "It's my birthday!",
+   "spoken": true
+  },
+  {
+   "a": 200.8,
+   "b": 201.3,
+   "lang": "en",
+   "text": "I know.",
+   "spoken": true
+  },
+  {
+   "a": 201.5,
+   "b": 203.8,
+   "lang": "en",
+   "text": "Then why are we being so serious?!",
+   "spoken": true
+  },
+  {
+   "a": 204.3,
+   "b": 206.6,
+   "lang": "it",
+   "text": "GIURIN GIURELLO!"
+  },
+  {
+   "a": 206.6,
+   "b": 209.3,
+   "lang": "it",
+   "text": "Deve ancora venire il bello!",
+   "en": "The best is yet to come!"
+  },
+  {
+   "a": 209.4,
+   "b": 212.2,
+   "lang": "it",
+   "text": "Ehi, Ireex, ci pensi mai?",
+   "en": "Hey, Ireex, do you ever think about it?"
+  },
+  {
+   "a": 212.2,
+   "b": 215.6,
+   "lang": "it",
+   "text": "Quello che ieri sembrava impossibile,",
+   "en": "What looked impossible yesterday,"
+  },
+  {
+   "a": 215.6,
+   "b": 217.9,
+   "lang": "it",
+   "text": "OGGI LO FAI!",
+   "en": "TODAY YOU DO IT!"
+  },
+  {
+   "a": 217.9,
+   "b": 220.4,
+   "lang": "it",
+   "text": "Oggi lo fai!",
+   "en": "Today you do it!"
+  },
+  {
+   "a": 220.6,
+   "b": 222.2,
+   "lang": "it",
+   "text": "Giurin giurello,"
+  },
+  {
+   "a": 222.2,
+   "b": 224.0,
+   "lang": "it",
+   "text": "deve ancora venire il bello!",
+   "en": "the best is yet to come!"
+  },
+  {
+   "a": 224.0,
+   "b": 226.5,
+   "lang": "it",
+   "text": "Buon compleanno, Ireex!",
+   "en": "Happy birthday, Ireex!"
+  },
+  {
+   "a": 226.5,
+   "b": 229.3,
+   "lang": "it",
+   "text": "A domani ci pensiamo domani!",
+   "en": "Tomorrow can wait till tomorrow!"
+  },
+  {
+   "a": 229.3,
+   "b": 232.4,
+   "lang": "it",
+   "text": "Adesso alza le mani!",
+   "en": "Now put your hands up!"
+  },
+  {
+   "a": 232.7,
+   "b": 237.1,
+   "lang": "it",
+   "text": "Giurin giurello..."
+  },
+  {
+   "a": 237.1,
+   "b": 240.9,
+   "lang": "it",
+   "text": "Deve ancora venire...",
+   "en": "The best is yet..."
+  },
+  {
+   "a": 241.0,
+   "b": 244.6,
+   "lang": "it",
+   "text": "IL BELLO!",
+   "en": "TO COME!"
+  },
+  {
+   "a": 247.0,
+   "b": 249.8,
+   "lang": "en",
+   "text": "Happy birthday, future businesswoman.",
+   "spoken": true
+  },
+  {
+   "a": 250.4,
+   "b": 252.9,
+   "lang": "en",
+   "text": "I'm really glad we met.",
+   "spoken": true
+  },
+  {
+   "a": 254.0,
+   "b": 255.6,
+   "lang": "it",
+   "text": "Giurin giurello.",
+   "spoken": true,
+   "pinky": true
+  },
+  {
+   "a": 256.0,
+   "b": 257.6,
+   "lang": "it",
+   "text": "Giurin giurello.",
+   "spoken": true,
+   "pinky": true
+  }
+ ]
+}
